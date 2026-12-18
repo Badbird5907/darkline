@@ -814,6 +814,7 @@ impl EditDoc {
         }
         if let Some(Obj::Dict(perms)) = self.dget(&cat, b"Perms")
             && let Some(mdp) = perms.get(b"DocMDP")
+            && !matches!(mdp, Obj::Null)
             && !matches!(mdp, Obj::Ref(r) if values.contains(r))
         {
             info.fields += 1;
