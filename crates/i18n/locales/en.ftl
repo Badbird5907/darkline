@@ -4865,3 +4865,26 @@ sign-vintage = Vintage
 sign-replay = Replay
 # Under the pad when the live ink effect couldn't be made; Standard is the built-in signature style.
 sign-ink-error = Couldn’t create the ink effect. Choose Standard instead.
+
+## Sign a separate copy with a certificate.
+cert-command = Sign with a certificate…
+cert-title = Sign with a certificate
+cert-about = Sign a copy of “{ $name }”. The original stays unchanged.
+cert-source = Certificate source
+cert-file = PKCS#12 file
+cert-card = Card or token
+cert-pin-needed = Enter the token PIN.
+cert-bad-url = Enter an HTTP or HTTPS URL without a username or password.
+cert-open-failed = Couldn’t open a signing certificate. Check the file and password.
+cert-module = Choose a trusted PKCS#11 library from your card or token provider. It will run on this computer.
+cert-pick = Certificate
+cert-issuer = Issued by { $issuer } · Expires { $date }
+cert-hidden = No visible signature
+cert-pin = Token PIN
+cert-field = Signature field
+cert-new = Create a new field
+cert-time = Timestamp server URL (optional)
+cert-root = Choose a trusted timestamp root…
+cert-save = Sign and save…
+cert-filename = { $name } signed.pdf
+cert-failure = Couldn’t sign the copy. { $error }
